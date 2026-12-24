@@ -1,0 +1,3 @@
+SELECT COUNT(*) AS films_longer_than_avg
+FROM film
+WHERE length > (SELECT AVG(length) FROM film);

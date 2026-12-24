@@ -1,0 +1,5 @@
+SELECT EXTRACT(MONTH FROM payment_date) AS payment_month, COUNT(rental_id) AS rental_count
+FROM payment
+GROUP BY EXTRACT(MONTH FROM payment_date)
+ORDER BY SUM(amount) DESC
+LIMIT 1;
